@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Yuri Nunes | Portfólio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600&family=Zen+Kaku+Gothic+New:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+</head>
+<body>
+
+  <!-- Vídeo de fundo -->
+  <video autoplay muted loop id="bg-video" playsinline>
+    <source src="assets/background.mp4" type="video/mp4" />
+    Seu navegador não suporta vídeo.
+  </video>
+
+  <!-- Overlay escura -->
+  <div class="overlay"></div>
+
+  <!-- Barra superior com redes sociais -->
+  <nav class="topbar" role="navigation" aria-label="Links rápidos">
+    <ul>
+      <li>
+        <a href="https://github.com/seuusuario" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+          <i class="fab fa-github"></i> <span>GitHub</span>
+        </a>
+      </li>
+      <li>
+        <a href="https://linkedin.com/in/seuusuario" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+          <i class="fab fa-linkedin"></i> <span>LinkedIn</span>
+        </a>
+      </li>
+      <li>
+        <a href="https://www.instagram.com/yurinfoficial/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+          <i class="fab fa-instagram"></i> <span>Instagram</span>
+        </a>
+      </li>
+      <li>
+        <a href="#contact" aria-label="Ir para contato">
+          <i class="fas fa-envelope"></i> <span>Contato</span>
+        </a>
+      </li>
+    </ul>
+  </nav>
+
+  <!-- Conteúdo -->
+  <header class="hero">
+    <h1>Yuri Nunes</h1>
+    <p>Desenvolvedor Full Stack | Elegância e Código</p>
+  </header>
+
+  <main>
+    <section class="about">
+      <h2>Sobre Mim</h2>
+      <p>
+        Sou um desenvolvedor full stack apaixonado por tecnologia e estética. Meu estilo é guiado pela filosofia samurai — disciplina, foco e precisão. Crio experiências digitais impactantes com código limpo, performance e beleza minimalista.
+      </p>
+    </section>
+
+    <section class="skills">
+      <h2>Habilidades</h2>
+      <ul>
+        <li>JavaScript / Node.js / TypeScript</li>
+        <li>React / Next.js / Vue</li>
+        <li>HTML5 / CSS3 / Tailwind</li>
+        <li>MongoDB / PostgreSQL</li>
+        <li>APIs REST e JWT</li>
+        <li>UI/UX Design</li>
+      </ul>
+    </section>
+
+    <section class="projects">
+      <h2>Projetos</h2>
+      <div class="project">
+        <h3>Ifome</h3>
+        <p>Dashboard inspirado no app de delivery ifood .</p>
+      </div>
+      <div class="project">
+        <h3>Kodama Blog</h3>
+        <p>Blog pessoal com painel de escrita markdown, deploy serverless e design estilo pergaminho.</p>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <h2>Contato</h2>
+      <form id="contact-form">
+        <input type="text" name="name" placeholder="Seu nome" required />
+        <input type="email" name="email" placeholder="Seu e-mail" required />
+        <textarea name="message" placeholder="Sua mensagem" rows="4" required></textarea>
+        <button type="submit">Enviar</button>
+      </form>
+      <div class="social">
+        <a href="https://github.com/seuusuario" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://linkedin.com/in/seuusuario" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://www.instagram.com/yurinfoficial/" target="_blank" rel="noopener noreferrer">Instagram</a>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
